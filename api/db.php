@@ -6,7 +6,6 @@
 //                                 Never commit your own config.php there.
 //   2. config.local.php        -> YOUR laptop. Copy config.local.example.php to config.local.php
 //                                 and edit it. It is in .gitignore, so it never gets pushed.
-
 declare(strict_types=1);
 
 function load_config(): array {

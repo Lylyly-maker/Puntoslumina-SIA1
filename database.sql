@@ -3,6 +3,7 @@
 -- (that resets the tables, so keep your sample data in here).
 -- Do NOT add CREATE DATABASE or USE lines; the server picks the database for you.
 
+-- users: one row = one person who logs in (student or activity coordinator)
 CREATE TABLE users (
   id INT AUTO_INCREMENT PRIMARY KEY,
   student_id VARCHAR(20) NOT NULL UNIQUE,
@@ -41,10 +42,11 @@ CREATE TABLE proofs (
   FOREIGN KEY (claim_id) REFERENCES point_claims(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
--- Sample data (password_hash values are placeholders; real hashing comes in the API)
+-- Sample data. Both sample accounts use the password: password123
+-- (password_hash holds a bcrypt hash made with PHP's password_hash, never the plain password)
 INSERT INTO users (student_id, name, password_hash, role) VALUES
-  ('COORD-001', 'Sample Coordinator', 'placeholder_hash', 'coordinator'),
-  ('2023-0001', 'Sample Student', 'placeholder_hash', 'student');
+  ('COORD-001', 'Sample Coordinator', '$2y$12$zff4bsb5iBPgb5VYQmOhoeotaLpvdFp4kJK9TpyBHietsx7XS4u6O', 'coordinator'),
+  ('2023-0001', 'Sample Student', '$2y$12$zff4bsb5iBPgb5VYQmOhoeotaLpvdFp4kJK9TpyBHietsx7XS4u6O', 'student');
 
 INSERT INTO activities (title, description, points, activity_date) VALUES
   ('IT Seminar', 'Seminar on web development', 5, '2026-10-10'),
