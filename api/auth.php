@@ -3,8 +3,8 @@
 //   POST auth.php?action=login   body: {"student_id": "...", "password": "..."}
 //   GET  auth.php?action=me
 //   POST auth.php?action=logout
-require _DIR_ . '/db.php';
-require _DIR_ . '/_auth.php';
+require __DIR__ . '/db.php';
+require __DIR__ . '/_auth.php';
 
 $method = $_SERVER['REQUEST_METHOD'];
 $action = $_GET['action'] ?? '';

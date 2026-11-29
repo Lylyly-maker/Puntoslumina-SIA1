@@ -4,8 +4,8 @@
 //   POST           -> coordinator adds an activity
 //   PUT    ?id=    -> coordinator edits an activity
 //   DELETE ?id=    -> coordinator deletes an activity
-require _DIR_ . '/db.php';
-require _DIR_ . '/_auth.php';
+require __DIR__ . '/db.php';
+require __DIR__ . '/_auth.php';
 
 $method = $_SERVER['REQUEST_METHOD'];
 $id = isset($_GET['id']) ? (int)$_GET['id'] : null;

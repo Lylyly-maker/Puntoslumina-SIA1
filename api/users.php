@@ -4,8 +4,8 @@
 //   POST           -> coordinator creates an account
 //   PUT    ?id=    -> coordinator changes name and role
 //   DELETE ?id=    -> coordinator deletes an account
-require _DIR_ . '/db.php';
-require _DIR_ . '/_auth.php';
+require __DIR__ . '/db.php';
+require __DIR__ . '/_auth.php';
 
 $method = $_SERVER['REQUEST_METHOD'];
 $id = isset($_GET['id']) ? (int)$_GET['id'] : null;
@@ -32,7 +32,7 @@ switch ($method) {
 
         if ($studentId === '' || mb_strlen($studentId) > 20) json_out(['error' => 'student_id is required (max 20 characters)'], 400);
         if ($name === '' || mb_strlen($name) > 100) json_out(['error' => 'Name is required (max 100 characters)'], 400);
-        if (strlen($password) < 😎 json_out(['error' => 'Password must be at least 8 characters'], 400);
+        if (strlen($password) < 8) json_out(['error' => 'Password must be at least 8 characters'], 400);
         if (!in_array($role, ['student', 'coordinator'], true)) json_out(['error' => 'Role must be student or coordinator'], 400);
 
         try {

@@ -4,8 +4,8 @@
 //   POST                -> student adds another proof to their own claim
 //   PUT    ?id=         -> student replaces the file_path of their own proof (claim must still be pending)
 //   DELETE ?id=         -> coordinator deletes a proof
-require _DIR_ . '/db.php';
-require _DIR_ . '/_auth.php';
+require __DIR__ . '/db.php';
+require __DIR__ . '/_auth.php';
 
 $method = $_SERVER['REQUEST_METHOD'];
 $id = isset($_GET['id']) ? (int)$_GET['id'] : null;
