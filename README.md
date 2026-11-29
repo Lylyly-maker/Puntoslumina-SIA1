@@ -17,6 +17,7 @@ Students need to earn co-curricular points by joining seminars, outreach program
 | Activities | id, title, description, points, activity_date |
 | Point Claims | id, student_id, activity_id, status, submitted_at |
 | Proofs | id, claim_id, file_path, uploaded_at |
+| Users | id, student_id, name, password_hash, role |
 
 ### Key feature
 The system calculates each student's earned points compared with the required points. Only approved claims are counted. PHP must check this rule on the server so users cannot bypass it by changing something on the React frontend.

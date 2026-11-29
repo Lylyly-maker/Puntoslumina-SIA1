@@ -9,7 +9,7 @@
 require __DIR__ . '/db.php';
 require __DIR__ . '/_auth.php';
     
-const REQUIRED_POINTS = 20;   // points a student must earn before graduating (change to your school's number)
+const REQUIRED_POINTS = 30;   // points a student must earn before graduating (change to your school's number)
 
 $method = $_SERVER['REQUEST_METHOD'];
 $id = isset($_GET['id']) ? (int)$_GET['id'] : null;

@@ -2,6 +2,10 @@
 -- The server imports this file into YOUR database whenever it changes
 -- (that resets the tables, so keep your sample data in here).
 -- Do NOT add CREATE DATABASE or USE lines; the server picks the database for you.
+DROP TABLE IF EXISTS proofs;
+DROP TABLE IF EXISTS point_claims;
+DROP TABLE IF EXISTS activities;
+DROP TABLE IF EXISTS users;
 
 -- users: one row = one person who logs in (student or activity coordinator)
 CREATE TABLE users (
