@@ -6,9 +6,9 @@
 //   POST                       -> student submits a claim for themselves (proof is required)
 //   PUT    ?id=                -> coordinator approves or rejects
 //   DELETE ?id=                -> coordinator deletes a claim
-require _DIR_ . '/db.php';
-require _DIR_ . '/_auth.php';
-
+require __DIR__ . '/db.php';
+require __DIR__ . '/_auth.php';
+    
 const REQUIRED_POINTS = 20;   // points a student must earn before graduating (change to your school's number)
 
 $method = $_SERVER['REQUEST_METHOD'];
