@@ -1,6 +1,6 @@
 <?php
 // _auth.php: session + role helpers.
-// Every endpoint file does: require _DIR_ . '/db.php'; require _DIR_ . '/_auth.php';
+// Every endpoint file does: require __DIR__ . '/db.php'; require __DIR__ . '/_auth.php';
 //
 // Roles in PuntosLumina: 'student' and 'coordinator' (the Activity Coordinator).
 // Login column: student_id.
