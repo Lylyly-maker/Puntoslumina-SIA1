@@ -49,8 +49,8 @@ CREATE TABLE proofs (
 -- Sample data. Both sample accounts use the password: password123
 -- (password_hash holds a bcrypt hash made with PHP's password_hash, never the plain password)
 INSERT INTO users (student_id, name, password_hash, role) VALUES
-  ('COORD-001', 'Sample Coordinator', '$2y$10$O9ek0IOHQJphQYrqWiGoRegrU47hQM3git971uRlgV0FRr3.775hh9Xq', 'coordinator'),
-  ('2023-0001', 'Sample Student', '$2y$10$O9ek0IOHQJphQYrqWiGoRegrU47hQM3971uRlgV0FRr3.775hh9Xq', 'student');
+  ('COORD-001', 'Sample Coordinator', '$2y$10$OujF04V43Rs2Nqy4xfPIHe11xChZ3JKhcKjI9q8OHskIYpeZxTtde', 'coordinator'),
+  ('2023-0001', 'Sample Student', '$2y$10$OujF04V43Rs2Nqy4xfPIHe11xChZ3JKhcKjI9q8OHskIYpeZxTtde', 'student');
 
 INSERT INTO activities (title, description, points, activity_date) VALUES
   ('IT Seminar', 'Seminar on web development', 5, '2026-10-10'),
